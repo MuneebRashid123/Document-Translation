@@ -1,0 +1,311 @@
+
+html {
+  scroll-behavior: smooth; 
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077ff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.4s ease;
+}
+
+.navbar:hover {
+  background: #0056b3;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+
+section:target {
+  animation: highlightSection 1s ease;
+  border-radius: 10px;
+}
+@keyframes highlightSection {
+  from { background-color: rgba(0, 119, 255, 0.15); }
+  to { background-color: transparent; }
+}
+
+
+.banner {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  background: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbEgaCKz63FckwgUdq1Af0H-cf2_oLdkar1eo8kVmLMQ6uRuqOJK_oYBirlopgakdHffk&usqp=CAU") 
+    center center / cover no-repeat;
+}
+
+.banner-content {
+  max-width: 800px;
+  padding: 20px;
+}
+
+.banner-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  transition: transform 0.3s ease;
+}
+
+.banner-content h1:hover {
+  transform: scale(1.05);
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+.btn-primary {
+  background: #ffeb3b;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #ffc107;
+  transform: translateY(-5px);
+}
+
+/* -------------------- Upload Section -------------------- */
+.upload-section {
+  padding: 3rem;
+  text-align: center;
+  background: #e3f2fd;
+  transition: background 0.3s ease;
+}
+
+.upload-section:hover {
+  background: #bbdefb;
+}
+
+.upload-section input, .upload-section select, .upload-section button {
+  padding: 0.7rem;
+  margin: 0.4rem;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.upload-section input:focus, .upload-section select:focus {
+  outline: 2px solid #0077ff;
+}
+
+.upload-section button {
+  background: #0077ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.upload-section button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* -------------------- Features -------------------- */
+.features {
+  padding: 3rem;
+  background: #fce4ec;
+  text-align: center;
+}
+
+.feature-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.feature {
+  background: #fff3f6;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 250px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-10px) scale(1.05);
+  background: #f8bbd0;
+}
+
+
+.about {
+  padding: 3rem;
+  text-align: center;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  animation: fadeInUp 1.5s ease;
+  border-radius: 15px;
+  margin: 2rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+}
+
+.about:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+}
+
+/* -------------------- Contact Section -------------------- */
+.contact {
+  padding: 3rem;
+  text-align: center;
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  border-radius: 15px;
+  margin: 2rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+}
+
+.contact:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #ffe0b2, #ffcc80);
+}
+
+.contact-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  width: 220px;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+}
+
+.footer {
+  text-align: center;
+  background: #0077ff;
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+  transition: background 0.3s ease;
+}
+
+.footer:hover {
+  background: #0056b3;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+  .banner-content h1 {
+    font-size: 2.5rem;
+  }
+  .feature-boxes {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .banner {
+    height: 60vh;
+  }
+  .banner-content h1 {
+    font-size: 2rem;
+  }
+  .feature {
+    width: 200px;
+  }
+  .contact-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-content h1 {
+    font-size: 1.6rem;
+  }
+  .btn-primary {
+    padding: 0.6rem 1rem;
+  }
+  .feature {
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+  }
+}
